@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Сгущёнка. Гуще не бывает</title>
+<meta name="claude:search" content="Мобильная версия промо-сайта синей банки сгущёнки: одна непрерывная история на прокрутке, 3D-банка, карамель, десерты и пирамида.">
+<link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1aa0ea">
+<style>
+@font-face{font-family:Dela;src:url(fonts/dela-gothic-one-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Dela;src:url(fonts/dela-gothic-one-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Onest;font-weight:100 900;src:url(fonts/onest-cyrillic-wght-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+2116}
+@font-face{font-family:Onest;font-weight:100 900;src:url(fonts/onest-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+:root{--blue:#1aa0ea;--sky:#4db8f3;--navy:#1f1a86;--milk:#fff9ec;--car:#d5812f;--h:100vh;--h:100svh;--u:min(100vw,calc(var(--h)*.52));--st:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--blue);scrollbar-width:none;-webkit-text-size-adjust:100%}::-webkit-scrollbar{display:none}
+body{color:var(--navy);font:600 17px/1.35 Onest,sans-serif;overflow-x:clip;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.d{font-family:Dela,sans-serif;font-weight:400;line-height:.92;text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap}
+#stage{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden}
+#probe{position:fixed;visibility:hidden;width:0;height:100vh;height:100svh}
+.sc,.bk,.fr,#gl,#flood{position:absolute;inset:0}.bk{z-index:1}.fr{z-index:4;pointer-events:none;height:var(--h)}
+#flood{z-index:2;width:100%;height:100%}#gl{z-index:3;width:100%;height:100%;pointer-events:none}
+.p{position:absolute}.ch{display:inline-block;will-change:transform}.f{transform-origin:0 0}
+/* 1 */
+#a .bk{background:var(--blue)}.rays{position:absolute;left:50%;top:calc(var(--h)*.5);width:1900px;height:1900px;margin:-950px;background:repeating-conic-gradient(var(--sky) 0 7.5deg,var(--blue) 7.5deg 15deg)}
+#gu{left:16px;top:calc(var(--h)*.085 + var(--st));color:var(--milk)}#gu span.s{display:block;transform:scaleY(calc(1.75*var(--k,1)));transform-origin:0 0}
+#nb{left:16px;bottom:78px;color:var(--milk);-webkit-text-stroke:16px var(--navy);paint-order:stroke fill;line-height:.98}
+#a .cap{left:20px;right:20px;bottom:22px;display:flex;justify-content:space-between;gap:16px;font-size:16px;line-height:1.25}#a .cap span:last-child{text-align:right}
+/* 2 */
+#b .bk{background:var(--milk)}#mo,#sa{left:16px;top:calc(var(--h)*.075 + var(--st))}#mo .s,#sa .s{display:block;transform:scaleY(calc(1.5*var(--k,1)));transform-origin:0 0}#sa{color:var(--blue)}
+  .fact{top:calc(var(--h)*.21 + var(--st));width:64vw}.fact b{display:block;font:400 calc(var(--u)*.19)/1 Dela,sans-serif;color:var(--blue);margin-bottom:6px}#f1{left:20px}#f2{right:20px;text-align:right}#f2 b{color:var(--navy)}
+#vs{left:16px;top:calc(var(--h)*.065 + var(--st));opacity:0}
+/* 3 */
+#c .bk{overflow:hidden}#c .m{position:absolute;left:50%;top:50%;width:150vw;height:150lvh;margin:-75lvh -75vw;background:url(img/m-milk.webp) center/cover;will-change:transform}#c .m i{position:absolute;inset:0;background:url(img/m-caramel.webp) center/cover;opacity:0;will-change:opacity}
+#w1,#w2{left:20px;top:calc(var(--h)*.07 + var(--st));font-size:calc(var(--u)*.115)}
+#ck{left:16px;top:calc(var(--h)*.15 + var(--st));font-size:calc(var(--u)*.44);line-height:.86;letter-spacing:-.03em}#ck div{display:flex;align-items:flex-end}#ck span{display:inline-block;width:.84em;text-align:center}#ck em{font:700 24px/1 Onest,sans-serif;letter-spacing:0;text-transform:none;margin:0 0 .75em .25em}
+#q1,#q2{left:20px;width:66vw;bottom:34px}
+/* 4 */
+#e .bk{background:var(--navy)}#lt{position:absolute;left:14px;right:14px;top:calc(var(--h)*.075 + var(--st));height:calc(var(--h)*.72);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}#lt svg{width:100%;height:100%;fill:var(--blue);transform-origin:50% 0}
+#z1{left:20px;bottom:34px;width:46vw;color:var(--milk)}
+/* 5 */
+#col,#col2{position:absolute;left:0;top:0;width:100%;will-change:transform}.pn,.tx{position:absolute;left:0;width:100%}.tx h3{position:absolute;left:16px}.tx p{position:absolute;left:20px;width:62vw}.pn img{position:absolute;will-change:transform;pointer-events:auto}
+#g1{background:var(--milk)}#t1 h3{color:var(--car)}#t2,#t4{color:var(--milk)}#t1 p{width:42vw}#t4 p{width:42vw}#t1 h2{position:absolute;left:16px;line-height:.9}#g2{background:var(--navy);color:var(--milk)}#g3{background:var(--sky)}#g4{background:var(--car);color:var(--milk)}
+#milk,#milks{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+/* 6 */
+#k .bk{background:var(--car)}#fin{left:16px;top:calc(var(--h)*.06 + var(--st));color:var(--milk)}
+#go{left:20px;right:20px;bottom:58px;pointer-events:auto}button{width:100%;border:0;font:400 20px/1 Dela,sans-serif;text-transform:uppercase;color:var(--milk);background:var(--navy);height:62px;border-radius:99px;touch-action:manipulation}button:active{background:var(--milk);color:var(--navy)}
+#ft{left:0;right:0;bottom:6px;text-align:center;font-size:15px}#ft a{color:inherit;pointer-events:auto;display:inline-block;padding:12px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--milk);outline-offset:3px}
+#load{position:fixed;inset:0;z-index:50;background:var(--navy);display:grid;place-items:center;overflow:hidden}#load i{position:absolute;inset:0;background:var(--blue);transform:translateY(100%);will-change:transform}#load p{position:relative;display:flex;font:400 84px/1 Dela,sans-serif;color:var(--milk);letter-spacing:0}#load span{display:block;height:1em;overflow:hidden}#load b,#load u{display:block;font-weight:400;text-decoration:none;height:1em;line-height:1em}#load b{will-change:transform}#load .n1{width:.86em;text-align:center}#load .n2{width:.86em;text-align:center}#load .n3{position:absolute;right:100%;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js","three/addons/":"./lib/addons/"}}</script>
+</head><body><div id="load" class="d" role="status" aria-label="Загрузка"><i></i><p aria-hidden="true"><span class="n3">1</span><span class="n2"><b><u>0</u><u>1</u><u>2</u><u>3</u><u>4</u><u>5</u><u>6</u><u>7</u><u>8</u><u>9</u><u>0</u></b></span><span class="n1"><b><u>0</u><u>1</u><u>2</u><u>3</u><u>4</u><u>5</u><u>6</u><u>7</u><u>8</u><u>9</u><u>0</u></b></span><span>%</span></p></div><div id="probe"></div>
+<main id="stage">
+<section class="sc" id="a"><div class="bk"><div class="rays"></div><div class="p d f" id="gu" data-w="1"><span class="s" data-split>Гуще</span></div></div><div class="fr"><h1 class="p f" id="nb" data-w="1" aria-label="Гуще не бывает"><span data-split>не</span><br><span data-split>бывает</span></h1><p class="p cap"><span>Синяя банка с&nbsp;верхней полки</span><span>Свайпни вбок, покрути</span></p></div></section>
+<section class="sc" id="b"><div class="bk"><h2 class="p f" id="mo" data-w="1"><span class="s" data-split>Молоко</span></h2><h2 class="p f" id="sa" data-w="1"><span class="s" data-split>Сахар</span></h2></div><div class="fr"><p class="p fact" id="f1"><b>8,5%</b>жирность. Молоко цельное, поэтому и&nbsp;вкус целиком.</p><p class="p fact" id="f2"><b>2</b>ингредиента. Состав короче, чем этот абзац.</p><h2 class="p" id="vs">И всё</h2></div></section>
+<section class="sc" id="c"><div class="bk"><div class="m"><i></i></div></div><div class="fr"><h2 class="p" id="w1" data-split>Сгущёнка</h2><h2 class="p" id="w2" data-split>Варёнка</h2><div class="p d" id="ck"><div><span>0</span><em>ч</em></div><div><span>0</span><span>0</span><em>мин</em></div></div><p class="p" id="q1">Два часа на&nbsp;тихом огне. Вода всё время выше банки.</p><p class="p" id="q2">Открывать только остывшую. Это самое трудное.</p></div></section>
+<section class="sc" id="e"><div class="bk"><h2 id="lt" aria-label="Тянется"><svg viewBox="0 0 859 726" preserveAspectRatio="none"><path d="M859 210Q702 205 554 204V726H304V204Q155 205 0 210V0H859Z"/></svg><svg viewBox="0 0 803 726" preserveAspectRatio="none"><path d="M803 0Q796 169 796 363Q796 557 803 726H567V494H420Q325 644 281 726H9L171 501Q176 492 188 476Q85 449 42 389Q0 329 0 242Q0 131 80 66Q160 1 362 1H567V0ZM567 307V193H432Q346 193 302 198Q258 203 242 215Q226 227 226 249Q226 272 243 284Q260 296 304 302Q347 307 432 307Z"/></svg><svg viewBox="0 0 838 726" preserveAspectRatio="none"><path d="M838 0Q831 169 831 363Q831 557 838 726H603V454H235V726H0Q8 532 8 363Q8 194 0 0H235V272H603V0Z"/></svg><svg viewBox="0 0 787 726" preserveAspectRatio="none"><path d="M236 543Q616 541 787 532Q780 573 778 616Q777 660 777 726H0Q8 532 8 363Q8 194 0 0H777V181H236V277Q284 278 378 278Q537 278 707 272V444Q537 438 378 438Q284 438 236 439Z"/></svg><svg viewBox="0 0 859 726" preserveAspectRatio="none"><path d="M859 210Q702 205 554 204V726H304V204Q155 205 0 210V0H859Z"/></svg><svg viewBox="0 0 863 757" preserveAspectRatio="none"><path d="M0 387Q0 208 107 104Q214 0 440 0Q756 0 863 217Q773 248 652 310Q623 254 560 227Q498 200 433 200Q337 200 290 250Q243 301 243 375Q243 455 294 506Q344 556 448 556Q531 556 580 528Q629 501 652 441Q734 485 862 540Q812 661 695 709Q578 757 440 757Q214 757 107 661Q0 565 0 387Z"/></svg><svg viewBox="0 0 803 726" preserveAspectRatio="none"><path d="M803 0Q796 169 796 363Q796 557 803 726H567V494H420Q325 644 281 726H9L171 501Q176 492 188 476Q85 449 42 389Q0 329 0 242Q0 131 80 66Q160 1 362 1H567V0ZM567 307V193H432Q346 193 302 198Q258 203 242 215Q226 227 226 249Q226 272 243 284Q260 296 304 302Q347 307 432 307Z"/></svg></h2></div><div class="fr"><p class="p" id="z1">Потяни пальцем вбок: нить пойдёт следом.</p></div></section>
+<section class="sc" id="g"><div class="bk"><div id="col">
+<div class="pn" id="g1"><h2 class="f" data-w="1">Куда<br>её?</h2><h3 class="f" data-w="1">Орешки</h3><p>Две половинки, внутри варёнка.</p><img src="img/m-oreshki.webp" alt="Печенье «Орешки» с варёной сгущёнкой"></div>
+<div class="pn" id="g2"><h3 class="f" data-w="1">Блины</h3><p>Поливать щедро, пока верхний не&nbsp;скроется.</p><img src="img/m-blini.webp" alt="Стопка блинов со сгущёнкой"></div>
+<div class="pn" id="g3"><h3 class="f" data-w="1">Трубочки</h3><p>Свернуть, пока вафля горячая.</p><img src="img/m-trubochki.webp" alt="Трубочки с кремом"></div>
+<div class="pn" id="g4"><svg id="milks" aria-hidden="true"><path fill="#602c06" fill-opacity=".32"/></svg><h3 class="f" data-w=".5">Кофе</h3><p>Вместо молока и&nbsp;сахара сразу.</p><img src="img/m-kofe.webp" alt="Чашка кофе, в которую льётся сгущёнка"></div>
+</div><svg id="milk" aria-hidden="true"><defs><linearGradient id="mg"><stop offset="0" stop-color="#fffdf4"/><stop offset=".45" stop-color="#fff5dd"/><stop offset="1" stop-color="#d9c39c"/></linearGradient></defs><path fill="url(#mg)"/></svg></div><div class="fr"><div id="col2"></div></div></section>
+<section class="sc" id="k"><div class="bk"><h2 class="p f" id="fin" data-w="1"><span data-split>Осталось</span><br><span data-split>открыть</span></h2></div><div class="fr"><div class="p" id="go"><button id="open">Открыть банку</button></div><p class="p" id="ft"><a href="#top">Пересмотреть с&nbsp;начала</a></p></div></section>
+<svg id="flood" aria-hidden="true"><path fill="#fff9ec"/></svg><canvas id="gl"></canvas>
+</main><div id="track"></div>
+<script src="lib/gsap.min.js"></script><script src="lib/ScrollTrigger.min.js"></script><script type="module" src="js/mobile.js"></script>
+</body></html>

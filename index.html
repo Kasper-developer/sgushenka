@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Сгущёнка. Гуще не бывает</title>
+<meta name="claude:search" content="Промо-сайт синей банки сгущёнки: десктоп 1512 на 945 и отдельная мобильная версия 393 на 852, переключаются кнопкой. На телефоне мобильная открывается на весь экран.">
+<link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#E0E0E0}
+#w{position:fixed;left:50%;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(20,20,40,.20),0 6px 18px rgba(20,20,40,.10);background:#1aa0ea}
+iframe{display:block;border:0;width:100%;height:100%}
+#t{position:fixed;z-index:2;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:4px;border-radius:99px;background:#fff}
+#t button{border:0;border-radius:99px;background:none;color:#1f1a86;font:600 14px/1 system-ui,sans-serif;padding:0 16px;height:36px;white-space:nowrap;cursor:pointer}#t button small{font:inherit;font-weight:400;margin-left:5px}
+#t button[aria-pressed=true]{background:#1f1a86;color:#fff}#t button:focus-visible{outline:2px solid #1f1a86;outline-offset:2px}
+.phone #t{display:none}.phone #w{inset:0;left:0;width:100%;height:100%;border-radius:0;box-shadow:none}</style></head><body>
+<div id="t" role="group" aria-label="Версия сайта"><button data-v="d">Desktop<small>1512×945</small></button><button data-v="m">Mobile<small>393×852</small></button></div>
+<div id="w"></div>
+<script>{
+const w=document.getElementById('w'),b=[...document.querySelectorAll('#t button')],size={d:[1512,945,'site.html'],m:[393,852,'mobile.html']};
+const phone=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<=600;let v='';
+const load=u=>{const f=document.createElement('iframe');f.title='Промо-сайт сгущёнки';f.src=u;f.onload=()=>{try{f.contentWindow.focus()}catch(e){}};w.replaceChildren(f)};
+function fit(){if(phone)return;const[a,c]=size[v],T=62,m=Math.max(14,Math.min(innerWidth,innerHeight)*.03),k=Math.min((innerWidth-2*m)/a,(innerHeight-T-2*m)/c,v==='m'?1.25:9);
+w.style.cssText=`width:${a}px;height:${c}px;top:${T+(innerHeight-T)/2}px;margin:${-c/2}px 0 0 ${-a/2}px;transform:scale(${k});border-radius:${14/k}px`}
+function set(n){if(n===v)return;v=n;b.forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===n));fit();load(size[n][2])}
+if(phone){document.documentElement.classList.add('phone');load('mobile.html')}
+else{b.forEach(x=>x.onclick=()=>set(x.dataset.v));addEventListener('resize',fit);set(location.hash==='#mobile'?'m':'d')}
+}</script></body></html>
